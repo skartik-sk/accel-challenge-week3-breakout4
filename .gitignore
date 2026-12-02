@@ -2,3 +2,4 @@
 .it
 test-repo/
 cmd.sh
+.DS_Store
